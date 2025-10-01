@@ -1,0 +1,6 @@
+
+Perl is a high-level, general-purpose programming language.
+It was created by Larry Wall in 1987, initially as a Unix scripting language.
+Perl is widely used for system administration, web development, network programming, and more.
+Perl supports regular expressions, which makes it very powerful for text processing.
+The name Perl stands for Practical Extraction and Reporting Language.
